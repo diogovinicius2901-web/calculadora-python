@@ -11,18 +11,26 @@ def mostrar_menu():
     print("4 - Divisao")
     print("0 - Sair")
  
- 
+def ler_numero(mensagem):
+    while True:
+        texto = input(mensagem).strip().replace(",", ".")
+        try:
+            return float(texto)
+        except ValueError:
+            print("Valor invalido. Digite somente numeros (ex.: 10 ou 2.5).")
+
+
 def executar():
     while True:
         mostrar_menu()
-        opcao = input("Escolha uma opcao: ")
+        opcao = input("Escolha uma opcao: ").strip()
  
         if opcao == "0":
             print("Encerrando a calculadora. Ate mais!")
             break
  
         if opcao not in ("1", "2", "3", "4"):
-            print("Opcao invalida. Tente novamente.")
+            print("Opcao invalida. Escolha 0, 1, 2, 3 ou 4.")
             continue
  
         try:
@@ -46,7 +54,16 @@ def executar():
                 continue
  
         print(f"Resultado: {resultado}")
- 
+
  
 if __name__ == "__main__":
     executar()
+
+
+
+
+
+
+
+
+
