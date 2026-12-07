@@ -15,7 +15,7 @@ def mostrar_menu():
 def executar():
     while True:
         mostrar_menu()
-        opcao = input("Escolha uma opcao: ")
+        opcao = input("Escolha uma opcao: ").strip()
  
         if opcao == "0":
             print("Encerrando a calculadora. Ate mais!")
