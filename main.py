@@ -13,7 +13,7 @@ def mostrar_menu():
  
 def ler_numero(mensagem):
     while True:
-        texto = input(mensagem).strip()
+        texto = input(mensagem).strip().replace(",", ".")
         try:
             return float(texto)
         except ValueError:
