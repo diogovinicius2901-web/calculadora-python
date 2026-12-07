@@ -20,7 +20,6 @@ def ler_numero(mensagem):
             print("Valor invalido. Digite somente numeros (ex.: 10 ou 2.5).")
 
 
-
 def executar():
     while True:
         mostrar_menu()
