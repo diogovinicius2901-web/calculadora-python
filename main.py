@@ -11,7 +11,15 @@ def mostrar_menu():
     print("4 - Divisao")
     print("0 - Sair")
  
- 
+def ler_numero(mensagem):
+    while True:
+        texto = input(mensagem).strip()
+        try:
+            return float(texto)
+        except ValueError:
+            print("Valor invalido. Digite somente numeros (ex.: 10 ou 2.5).")
+
+
 def executar():
     while True:
         mostrar_menu()
