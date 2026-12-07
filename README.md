@@ -1,2 +1,2 @@
 # calculadora-python
-Projeto acadêmico de uma calculadora de terminal desenvolvida em Python.
+Projeto desenvolvido por Alex, com foco em cálculos, validações e organização do código.
