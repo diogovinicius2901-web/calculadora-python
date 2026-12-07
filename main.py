@@ -22,7 +22,7 @@ def executar():
             break
  
         if opcao not in ("1", "2", "3", "4"):
-            print("Opcao invalida. Tente novamente.")
+            print("Opcao invalida. Escolha 0, 1, 2, 3 ou 4.")
             continue
  
         try:
